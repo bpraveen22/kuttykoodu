@@ -1,0 +1,47 @@
+import React from 'react';
+import { AlertTriangle, ChevronRight, ArrowRight } from 'lucide-react';
+import { initialLowStockProducts } from '../adminData';
+
+export function LowStockWidget({ onNavigateTab }) {
+  return (
+    <div className="admin-widget-card">
+      <div className="admin-widget-header">
+        <h4 className="admin-widget-title warning">
+          <AlertTriangle size={18} />
+          Low Stock Products
+        </h4>
+        <button
+          className="admin-view-all-link"
+          onClick={() => onNavigateTab('inventory')}
+        >
+          View All <ArrowRight size={13} />
+        </button>
+      </div>
+
+      <div className="admin-low-stock-list">
+        {initialLowStockProducts.map((item) => (
+          <div
+            key={item.id}
+            className="admin-low-stock-item"
+            onClick={() => onNavigateTab('inventory')}
+          >
+            <div className="admin-low-stock-left">
+              <img
+                src={item.image}
+                alt={item.name}
+                className="admin-low-stock-img"
+                onError={(e) => { e.target.src = '/images/kuttykoodu-icon.png'; }}
+              />
+              <div className="admin-low-stock-info">
+                <span className="admin-low-stock-name">{item.name}</span>
+                <span className="admin-low-stock-count">Stock: {item.stock}</span>
+              </div>
+            </div>
+            <ChevronRight className="admin-chevron-icon" />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
