@@ -1111,6 +1111,33 @@
   color: #b91c1c;
 }
 
+.admin-order-pill.Confirmed,
+.admin-order-pill.Paid,
+.admin-order-pill.Processed,
+.admin-order-pill.Returned {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.admin-order-pill.Pending,
+.admin-order-pill.Packed {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.admin-order-pill.Failed,
+.admin-order-pill.Refunded {
+  background: #ffe4e6;
+  color: #be123c;
+}
+
+.admin-order-pill {
+  display: inline-block;
+  white-space: nowrap;
+  background: #f1f5f9;
+  color: #475569;
+}
+
 /* ==========================================================================
    Modals & Toast Notifications
    ========================================================================== */

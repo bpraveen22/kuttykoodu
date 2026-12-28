@@ -1,0 +1,1983 @@
+{
+  "categories": [
+    [
+      "maternity",
+      "Maternity Wear"
+    ],
+    [
+      "newborn",
+      "Newborn"
+    ],
+    [
+      "baby",
+      "Baby Clothing"
+    ],
+    [
+      "kids",
+      "Kids Clothing"
+    ],
+    [
+      "feeding",
+      "Feeding"
+    ],
+    [
+      "bath-care",
+      "Bath & Care"
+    ],
+    [
+      "toys",
+      "Toys & Learning"
+    ],
+    [
+      "travel",
+      "Travel"
+    ],
+    [
+      "nursery",
+      "Nursery"
+    ],
+    [
+      "gift-sets",
+      "Gift Sets"
+    ],
+    [
+      "hospital",
+      "Hospital Essentials"
+    ],
+    [
+      "weaning",
+      "Weaning & Feeding"
+    ]
+  ],
+  "stages": [
+    [
+      "pregnancy",
+      "Pregnancy",
+      "A little love on the way"
+    ],
+    [
+      "hospital-ready",
+      "Hospital Ready",
+      "Packed for your first hello"
+    ],
+    [
+      "newborn",
+      "Newborn",
+      "The sweetest beginnings"
+    ],
+    [
+      "0-3-months",
+      "0–3 Months",
+      "Softness for every snuggle"
+    ],
+    [
+      "3-6-months",
+      "3–6 Months",
+      "Discovering a little more"
+    ],
+    [
+      "6-12-months",
+      "6–12 Months",
+      "Big little discoveries"
+    ],
+    [
+      "1-2-years",
+      "1–2 Years",
+      "Ready for first steps"
+    ],
+    [
+      "2-3-years",
+      "2–3 Years",
+      "Curiosity takes the lead"
+    ],
+    [
+      "3-5-years",
+      "3–5 Years",
+      "Growing, playing, learning"
+    ]
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Cotton Cloud Swaddle Set",
+      "category": "newborn",
+      "price": 699,
+      "original": 999,
+      "stages": [
+        "hospital-ready",
+        "newborn",
+        "0-3-months"
+      ],
+      "imageKey": "/images/catalog/item-1.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 38,
+      "available": true,
+      "sizes": [],
+      "description": "Cotton swaddle blankets for wrapping and everyday cuddles.",
+      "details": [
+        "Folded cotton swaddle set",
+        "Lightweight blanket layers"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 50
+    },
+    {
+      "id": "2",
+      "name": "Everyday Nursing Dress",
+      "category": "maternity",
+      "price": 1499,
+      "original": 1999,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-2.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 51,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A relaxed maternity dress with a wrap-style nursing neckline.",
+      "details": [
+        "Short sleeves and gathered waist",
+        "Roomy maternity silhouette"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 49
+    },
+    {
+      "id": "3",
+      "name": "Little Explorer Play Kit",
+      "category": "toys",
+      "price": 899,
+      "original": 1199,
+      "stages": [
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-3.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 64,
+      "available": true,
+      "sizes": [],
+      "description": "A little play collection with a sensory ball, soft bunny and rattles.",
+      "details": [
+        "Mixed shapes and textures",
+        "Play kit for supervised discovery"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 48
+    },
+    {
+      "id": "4",
+      "name": "First Sips Feeding Set",
+      "category": "feeding",
+      "price": 649,
+      "original": 899,
+      "stages": [
+        "6-12-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-4.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 77,
+      "available": true,
+      "sizes": [],
+      "description": "A matching bottle and handled cup set for feeding routines.",
+      "details": [
+        "Feeding bottle included",
+        "Easy-grip handled cup"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 47
+    },
+    {
+      "id": "5",
+      "name": "Organic Cotton Sleepsuit",
+      "category": "baby",
+      "price": 599,
+      "original": 799,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-5.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 90,
+      "available": true,
+      "sizes": [
+        "0-3M",
+        "3-6M"
+      ],
+      "description": "A long-sleeved cotton sleepsuit with covered feet for baby outfits.",
+      "details": [
+        "Full-length front fastening",
+        "Enclosed feet"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 46
+    },
+    {
+      "id": "6",
+      "name": "Soft Touch Baby Towel",
+      "category": "bath-care",
+      "price": 549,
+      "original": 749,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-6.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 103,
+      "available": true,
+      "sizes": [],
+      "description": "A plush hooded towel for wrapping your baby after bath time.",
+      "details": [
+        "Hooded corner",
+        "Foldable everyday bath towel"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 45
+    },
+    {
+      "id": "7",
+      "name": "Comfort Carry Diaper Bag",
+      "category": "travel",
+      "price": 1899,
+      "original": 2499,
+      "stages": [
+        "hospital-ready",
+        "newborn",
+        "0-3-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-7.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 116,
+      "available": true,
+      "sizes": [],
+      "description": "An organised diaper bag for carrying changing essentials on outings.",
+      "details": [
+        "Zipped main compartment",
+        "Exterior bottle pocket"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 44
+    },
+    {
+      "id": "8",
+      "name": "Woodland Learning Blocks",
+      "category": "toys",
+      "price": 799,
+      "original": 1099,
+      "stages": [
+        "1-2-years",
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-8.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 129,
+      "available": true,
+      "sizes": [],
+      "description": "Wooden blocks for stacking, sorting and exploring shapes.",
+      "details": [
+        "Assorted block shapes",
+        "Letter and picture faces"
+      ],
+      "material": "Wood is described in this demo listing. Wood species and finish are not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 43
+    },
+    {
+      "id": "9",
+      "name": "Gentle Baby Wipes · 3 Pack",
+      "category": "bath-care",
+      "price": 299,
+      "original": 399,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "6-12-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-9.jpg",
+      "reusable": false,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 142,
+      "available": true,
+      "sizes": [],
+      "description": "A three-pack of baby wipes for your changing-bag checklist.",
+      "details": [
+        "Three resealable packs",
+        "Everyday consumable"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 42
+    },
+    {
+      "id": "10",
+      "name": "Daydream Nursery Blanket",
+      "category": "nursery",
+      "price": 999,
+      "original": 1399,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-10.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 155,
+      "available": true,
+      "sizes": [],
+      "description": "A knitted blanket to keep handy in your nursery collection.",
+      "details": [
+        "Textured knit",
+        "Foldable nursery blanket"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 41
+    },
+    {
+      "id": "11",
+      "name": "Bump Comfort Leggings",
+      "category": "maternity",
+      "price": 899,
+      "original": 1199,
+      "stages": [
+        "pregnancy"
+      ],
+      "imageKey": "/images/catalog/item-11.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 168,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Maternity leggings with a high waistband for everyday outfits.",
+      "details": [
+        "Over-bump waistband",
+        "Full-length leg"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 40
+    },
+    {
+      "id": "12",
+      "name": "Newborn Welcome Gift",
+      "category": "gift-sets",
+      "price": 1799,
+      "original": 2299,
+      "stages": [
+        "hospital-ready",
+        "newborn"
+      ],
+      "imageKey": "/images/catalog/item-12.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 181,
+      "available": true,
+      "sizes": [],
+      "description": "A newborn welcome gift with tiny clothing and a cuddly keepsake.",
+      "details": [
+        "Presentation gift box",
+        "Newborn clothing and plush toy theme"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 39
+    },
+    {
+      "id": "13",
+      "name": "Little Steps Cotton Co-ord",
+      "category": "kids",
+      "price": 849,
+      "original": 1099,
+      "stages": [
+        "1-2-years",
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-13.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 194,
+      "available": true,
+      "sizes": [
+        "1-2Y",
+        "2-3Y",
+        "3-4Y",
+        "4-5Y"
+      ],
+      "description": "A matching cotton top and shorts outfit for little ones.",
+      "details": [
+        "Two-piece co-ord",
+        "Short-sleeved top"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 38
+    },
+    {
+      "id": "14",
+      "name": "Silicone Weaning Bowl & Spoon",
+      "category": "weaning",
+      "price": 499,
+      "original": 699,
+      "stages": [
+        "6-12-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-14.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 207,
+      "available": true,
+      "sizes": [],
+      "description": "A silicone bowl and baby spoon for first mealtime practice.",
+      "details": [
+        "Bowl and spoon pair",
+        "Rounded bowl shape"
+      ],
+      "material": "Silicone is described in this demo listing. Full component specifications are not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 37
+    },
+    {
+      "id": "15",
+      "name": "Cuddle Nursing Pillow",
+      "category": "feeding",
+      "price": 1299,
+      "original": 1799,
+      "stages": [
+        "pregnancy",
+        "newborn",
+        "0-3-months"
+      ],
+      "imageKey": "/images/catalog/item-15.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 220,
+      "available": true,
+      "sizes": [],
+      "description": "A curved nursing pillow for your feeding corner.",
+      "details": [
+        "U-shaped cushion",
+        "Compact wraparound shape"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 36
+    },
+    {
+      "id": "16",
+      "name": "Baby Gentle Wash",
+      "category": "bath-care",
+      "price": 349,
+      "original": 449,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-16.jpg",
+      "reusable": false,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 233,
+      "available": true,
+      "sizes": [],
+      "description": "A baby wash bottle for your bath-time essentials collection.",
+      "details": [
+        "Pump dispenser",
+        "Everyday bath-care item"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 35
+    },
+    {
+      "id": "17",
+      "name": "Fold & Go Stroller",
+      "category": "travel",
+      "price": 6999,
+      "original": 8999,
+      "stages": [
+        "6-12-months",
+        "1-2-years",
+        "2-3-years"
+      ],
+      "imageKey": "/images/catalog/item-17.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 246,
+      "available": true,
+      "sizes": [],
+      "description": "A compact stroller for family outings and daily walks.",
+      "details": [
+        "Canopy and storage basket",
+        "Wheeled stroller frame"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 34
+    },
+    {
+      "id": "18",
+      "name": "Bedtime Glow Night Light",
+      "category": "nursery",
+      "price": 1199,
+      "original": 1499,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-18.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 259,
+      "available": true,
+      "sizes": [],
+      "description": "A cloud-shaped light to brighten a nursery corner.",
+      "details": [
+        "Cloud silhouette",
+        "Warm-glow design"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 33
+    },
+    {
+      "id": "19",
+      "name": "Newborn Cotton Mittens & Cap",
+      "category": "newborn",
+      "price": 349,
+      "original": 499,
+      "stages": [
+        "hospital-ready",
+        "newborn",
+        "0-3-months"
+      ],
+      "imageKey": "/images/catalog/item-19.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 272,
+      "available": true,
+      "sizes": [],
+      "description": "A matching cotton cap and mittens for a newborn wardrobe.",
+      "details": [
+        "One cap and a pair of mittens",
+        "Coordinated cotton pieces"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 32
+    },
+    {
+      "id": "20",
+      "name": "Pregnancy Support Pillow",
+      "category": "maternity",
+      "price": 1899,
+      "original": 2499,
+      "stages": [
+        "pregnancy"
+      ],
+      "imageKey": "/images/catalog/item-20.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 285,
+      "available": true,
+      "sizes": [],
+      "description": "A large curved pillow for a maternity rest corner.",
+      "details": [
+        "U-shaped full-body cushion",
+        "Wraparound support design"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 31
+    },
+    {
+      "id": "21",
+      "name": "Gentle First Bath Tub",
+      "category": "bath-care",
+      "price": 1499,
+      "original": 1899,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-21.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 298,
+      "available": true,
+      "sizes": [],
+      "description": "An infant bath tub for your baby bath-time setup.",
+      "details": [
+        "Contoured tub shape",
+        "Compact standalone basin"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 30
+    },
+    {
+      "id": "22",
+      "name": "Soft Fit Diapers · 40 Pack",
+      "category": "newborn",
+      "price": 599,
+      "original": 749,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-22.jpg",
+      "reusable": false,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 311,
+      "available": true,
+      "sizes": [],
+      "description": "A pack of newborn diapers for everyday changing routines.",
+      "details": [
+        "40-pack demo listing",
+        "Disposable changing essential"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 29
+    },
+    {
+      "id": "23",
+      "name": "Pocket Puzzle Animals",
+      "category": "toys",
+      "price": 599,
+      "original": 799,
+      "stages": [
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-23.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 324,
+      "available": true,
+      "sizes": [],
+      "description": "A wooden animal puzzle for matching shapes during play.",
+      "details": [
+        "Animal-shaped pieces",
+        "Matching wooden tray"
+      ],
+      "material": "Wood is described in this demo listing. Wood species and finish are not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 28
+    },
+    {
+      "id": "24",
+      "name": "Hospital Bag Essentials Kit",
+      "category": "hospital",
+      "price": 2499,
+      "original": 2999,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-24.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 337,
+      "available": true,
+      "sizes": [],
+      "description": "A hospital bag collection for organising first-day baby essentials.",
+      "details": [
+        "Packed overnight-bag theme",
+        "Clothing and care essentials"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 27
+    },
+    {
+      "id": "25",
+      "name": "Pure Cotton Bodysuits · 3 Pack",
+      "category": "baby",
+      "price": 699,
+      "original": 999,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-25.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 350,
+      "available": true,
+      "sizes": [
+        "0-3M",
+        "3-6M"
+      ],
+      "description": "Three cotton bodysuits for rotating through everyday baby outfits.",
+      "details": [
+        "Three-piece pack",
+        "Short sleeves and bottom snaps"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 26
+    },
+    {
+      "id": "26",
+      "name": "Cozy Knit Footed Romper",
+      "category": "baby",
+      "price": 799,
+      "original": 1099,
+      "stages": [
+        "0-3-months",
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-26.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 363,
+      "available": true,
+      "sizes": [
+        "0-3M",
+        "3-6M",
+        "6-9M",
+        "9-12M"
+      ],
+      "description": "A knitted baby romper with long sleeves and enclosed feet.",
+      "details": [
+        "Textured knit design",
+        "Front button fastening"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 25
+    },
+    {
+      "id": "27",
+      "name": "Pastel Bloom Baby Cardigan",
+      "category": "baby",
+      "price": 849,
+      "original": 1199,
+      "stages": [
+        "3-6-months",
+        "6-12-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-27.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 376,
+      "available": true,
+      "sizes": [
+        "3-6M",
+        "6-9M",
+        "9-12M",
+        "1-2Y"
+      ],
+      "description": "A pastel baby cardigan to layer over everyday outfits.",
+      "details": [
+        "Long sleeves",
+        "Button-front design"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 24
+    },
+    {
+      "id": "28",
+      "name": "Tiny Toes Ribbed Leggings Set",
+      "category": "baby",
+      "price": 549,
+      "original": 749,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-28.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 389,
+      "available": true,
+      "sizes": [
+        "0-3M",
+        "3-6M"
+      ],
+      "description": "A ribbed top and leggings set for tiny everyday outfits.",
+      "details": [
+        "Coordinated two-piece set",
+        "Ribbed texture"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 23
+    },
+    {
+      "id": "29",
+      "name": "Sunny Days Dungaree Set",
+      "category": "kids",
+      "price": 999,
+      "original": 1399,
+      "stages": [
+        "1-2-years",
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-29.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 402,
+      "available": true,
+      "sizes": [
+        "1-2Y",
+        "2-3Y",
+        "3-4Y",
+        "4-5Y"
+      ],
+      "description": "A toddler dungaree and tee outfit for days of play.",
+      "details": [
+        "Dungarees with shoulder straps",
+        "Coordinating short-sleeved tee"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 22
+    },
+    {
+      "id": "30",
+      "name": "Soft Fleece Cotton Hoodie",
+      "category": "kids",
+      "price": 1099,
+      "original": 1499,
+      "stages": [
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-30.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 415,
+      "available": true,
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y"
+      ],
+      "description": "A cosy hooded jacket for layering over kids outfits.",
+      "details": [
+        "Hooded fleece design",
+        "Front zip fastening"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 21
+    },
+    {
+      "id": "31",
+      "name": "Floral Twirl Summer Dress",
+      "category": "kids",
+      "price": 899,
+      "original": 1199,
+      "stages": [
+        "1-2-years",
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-31.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 428,
+      "available": true,
+      "sizes": [
+        "1-2Y",
+        "2-3Y",
+        "3-4Y",
+        "4-5Y"
+      ],
+      "description": "A floral dress with a gathered skirt for sunny-day outfits.",
+      "details": [
+        "Floral print",
+        "Sleeveless summer style"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 20
+    },
+    {
+      "id": "32",
+      "name": "Playtime Active Jogger Set",
+      "category": "kids",
+      "price": 799,
+      "original": 1049,
+      "stages": [
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-32.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 441,
+      "available": true,
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y"
+      ],
+      "description": "A sweatshirt and jogger set for everyday playtime dressing.",
+      "details": [
+        "Two-piece outfit",
+        "Long sleeves and cuffed trousers"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 19
+    },
+    {
+      "id": "33",
+      "name": "Bamboo Nursing & Sleep Bra · 2 Pack",
+      "category": "maternity",
+      "price": 999,
+      "original": 1299,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-33.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 454,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A pair of nursing bras for a maternity clothing collection.",
+      "details": [
+        "Two-piece pack",
+        "Nursing-style cups"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 18
+    },
+    {
+      "id": "34",
+      "name": "Postpartum Comfort Wrap Robe",
+      "category": "maternity",
+      "price": 1699,
+      "original": 2199,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-34.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 467,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A wrap robe for a maternity and postpartum lounge wardrobe.",
+      "details": [
+        "Tie belt",
+        "Wrap-front design"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 17
+    },
+    {
+      "id": "35",
+      "name": "Anti-Colic Feeding Bottles · 2 Pack",
+      "category": "feeding",
+      "price": 749,
+      "original": 999,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-35.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 480,
+      "available": true,
+      "sizes": [],
+      "description": "A pair of feeding bottles for your daily baby feeding setup.",
+      "details": [
+        "Two-bottle pack",
+        "Protective bottle caps"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 16
+    },
+    {
+      "id": "36",
+      "name": "Soft Catch Silicone Bibs · 2 Pack",
+      "category": "feeding",
+      "price": 399,
+      "original": 549,
+      "stages": [
+        "3-6-months",
+        "6-12-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-36.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 493,
+      "available": true,
+      "sizes": [],
+      "description": "Two silicone catch bibs for first meals and snack time.",
+      "details": [
+        "Front catch pockets",
+        "Adjustable neck fastenings"
+      ],
+      "material": "Silicone is described in this demo listing. Full component specifications are not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 15
+    },
+    {
+      "id": "37",
+      "name": "Gentle Bottle Steriliser & Dryer",
+      "category": "feeding",
+      "price": 2499,
+      "original": 3299,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-37.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 506,
+      "available": true,
+      "sizes": [],
+      "description": "A countertop bottle-care appliance for organising feeding equipment.",
+      "details": [
+        "Bottle rack compartment",
+        "Steriliser and dryer demo model"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 14
+    },
+    {
+      "id": "38",
+      "name": "First Solids Feeder & Teether",
+      "category": "weaning",
+      "price": 399,
+      "original": 549,
+      "stages": [
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-38.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 519,
+      "available": true,
+      "sizes": [],
+      "description": "A silicone fruit feeder and teether for a first-meals collection.",
+      "details": [
+        "Handheld loop grip",
+        "Feeder and teether design"
+      ],
+      "material": "Silicone is described in this demo listing. Full component specifications are not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 13
+    },
+    {
+      "id": "39",
+      "name": "Suction Grip Divided Plate Set",
+      "category": "weaning",
+      "price": 699,
+      "original": 899,
+      "stages": [
+        "6-12-months",
+        "1-2-years",
+        "2-3-years"
+      ],
+      "imageKey": "/images/catalog/item-39.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 532,
+      "available": true,
+      "sizes": [],
+      "description": "A divided plate and spoon set for serving separate little portions.",
+      "details": [
+        "Divided plate sections",
+        "Matching baby spoon"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 12
+    },
+    {
+      "id": "40",
+      "name": "Easy-Sip 360 Trainer Cup",
+      "category": "weaning",
+      "price": 449,
+      "original": 599,
+      "stages": [
+        "6-12-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-40.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 545,
+      "available": true,
+      "sizes": [],
+      "description": "A handled trainer cup for practising little sips.",
+      "details": [
+        "Two side handles",
+        "Rounded drinking rim"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 11
+    },
+    {
+      "id": "41",
+      "name": "Ergonomic Baby Carrier Wrap",
+      "category": "travel",
+      "price": 2199,
+      "original": 2899,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-41.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 558,
+      "available": true,
+      "sizes": [],
+      "description": "A fabric baby carrier for your outings collection.",
+      "details": [
+        "Wrap-style fabric body",
+        "Adjustable fastening design"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 10
+    },
+    {
+      "id": "42",
+      "name": "Portable Travel Changing Mat",
+      "category": "travel",
+      "price": 599,
+      "original": 799,
+      "stages": [
+        "hospital-ready",
+        "newborn",
+        "0-3-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-42.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 571,
+      "available": true,
+      "sizes": [],
+      "description": "A portable padded changing mat for the diaper bag.",
+      "details": [
+        "Foldable mat",
+        "Flat changing surface"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 9
+    },
+    {
+      "id": "43",
+      "name": "Insulated Bottle & Snack Tote",
+      "category": "travel",
+      "price": 799,
+      "original": 1099,
+      "stages": [
+        "0-3-months",
+        "6-12-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-43.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 584,
+      "available": true,
+      "sizes": [],
+      "description": "A compact tote for packing bottles and snacks on the go.",
+      "details": [
+        "Carry handles",
+        "Zipped insulated-style bag"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 8
+    },
+    {
+      "id": "44",
+      "name": "Organic Cotton Fitted Crib Sheets",
+      "category": "nursery",
+      "price": 799,
+      "original": 1099,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-44.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 597,
+      "available": true,
+      "sizes": [],
+      "description": "A fitted crib sheet for a coordinated nursery bedding collection.",
+      "details": [
+        "Elasticated corners",
+        "Folded cotton sheet"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 7
+    },
+    {
+      "id": "45",
+      "name": "Calming Musical Cloud Mobile",
+      "category": "nursery",
+      "price": 1399,
+      "original": 1799,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-45.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 610,
+      "available": true,
+      "sizes": [],
+      "description": "A cloud-and-star mobile for decorating a nursery corner.",
+      "details": [
+        "Hanging cloud and star shapes",
+        "Suspended mobile design"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 6
+    },
+    {
+      "id": "46",
+      "name": "Soft Storage Rope Caddy Basket",
+      "category": "nursery",
+      "price": 649,
+      "original": 899,
+      "stages": [
+        "pregnancy",
+        "hospital-ready",
+        "newborn",
+        "0-3-months"
+      ],
+      "imageKey": "/images/catalog/item-46.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 623,
+      "available": true,
+      "sizes": [],
+      "description": "A rope caddy for keeping nursery supplies together.",
+      "details": [
+        "Open storage compartments",
+        "Carry handles"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 5
+    },
+    {
+      "id": "47",
+      "name": "Soft Sensory Crinkle Cloth Book",
+      "category": "toys",
+      "price": 449,
+      "original": 599,
+      "stages": [
+        "0-3-months",
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-47.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 636,
+      "available": true,
+      "sizes": [],
+      "description": "A soft fabric book for looking at pictures during sensory play.",
+      "details": [
+        "Cloth pages",
+        "Colourful picture panels"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 4
+    },
+    {
+      "id": "48",
+      "name": "Pastel Wooden Rainbow Stacker",
+      "category": "toys",
+      "price": 699,
+      "original": 949,
+      "stages": [
+        "1-2-years",
+        "2-3-years",
+        "3-5-years"
+      ],
+      "imageKey": "/images/catalog/item-48.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 649,
+      "available": true,
+      "sizes": [],
+      "description": "A pastel wooden rainbow for stacking and arranging.",
+      "details": [
+        "Nested curved pieces",
+        "Rainbow-shaped stacker"
+      ],
+      "material": "Wood is described in this demo listing. Wood species and finish are not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 3
+    },
+    {
+      "id": "49",
+      "name": "Musical Rattle & Teether Trio",
+      "category": "toys",
+      "price": 499,
+      "original": 699,
+      "stages": [
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-49.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 662,
+      "available": true,
+      "sizes": [],
+      "description": "A trio of rattles and teethers for supervised little-hand play.",
+      "details": [
+        "Three-piece toy collection",
+        "Mixed shapes and textures"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 2
+    },
+    {
+      "id": "50",
+      "name": "Sweet Welcome Baby Shower Gift Hamper",
+      "category": "gift-sets",
+      "price": 2299,
+      "original": 2999,
+      "stages": [
+        "pregnancy",
+        "hospital-ready",
+        "newborn"
+      ],
+      "imageKey": "/images/catalog/item-50.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 675,
+      "available": true,
+      "sizes": [],
+      "description": "A baby shower hamper with clothing and a plush keepsake.",
+      "details": [
+        "Open presentation hamper",
+        "New-arrival gift theme"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 1
+    },
+    {
+      "id": "51",
+      "name": "First Milestones Keepsake Gift Box",
+      "category": "gift-sets",
+      "price": 1999,
+      "original": 2599,
+      "stages": [
+        "newborn",
+        "0-3-months"
+      ],
+      "imageKey": "/images/catalog/item-51.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 688,
+      "available": true,
+      "sizes": [],
+      "description": "A keepsake box for collecting memories of early milestones.",
+      "details": [
+        "Presentation storage box",
+        "Cards and tiny keepsake accessories"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": 0
+    },
+    {
+      "id": "52",
+      "name": "Snuggle & Soothe Bedtime Box",
+      "category": "gift-sets",
+      "price": 1649,
+      "original": 2199,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months"
+      ],
+      "imageKey": "/images/catalog/item-52.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 701,
+      "available": true,
+      "sizes": [],
+      "description": "A bedtime-themed gift box with a blanket and plush bunny.",
+      "details": [
+        "Blanket and toy gift theme",
+        "Boxed presentation"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -1
+    },
+    {
+      "id": "53",
+      "name": "Mom & Baby First 48 Hours Kit",
+      "category": "hospital",
+      "price": 3199,
+      "original": 3999,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-53.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 714,
+      "available": true,
+      "sizes": [],
+      "description": "A mom-and-baby overnight kit for your hospital-bag checklist.",
+      "details": [
+        "Maternity and newborn essentials theme",
+        "Overnight-bag presentation"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -2
+    },
+    {
+      "id": "54",
+      "name": "Hospital Bag Toiletry & Care Pouch",
+      "category": "hospital",
+      "price": 799,
+      "original": 1099,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-54.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 727,
+      "available": true,
+      "sizes": [],
+      "description": "A separate toiletry pouch for organising your hospital bag.",
+      "details": [
+        "Zipped care pouch",
+        "Space for small care bottles"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -3
+    },
+    {
+      "id": "55",
+      "name": "Organic Coconut Baby Massage Oil",
+      "category": "bath-care",
+      "price": 399,
+      "original": 499,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "6-12-months"
+      ],
+      "imageKey": "/images/catalog/item-55.jpg",
+      "reusable": false,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 740,
+      "available": true,
+      "sizes": [],
+      "description": "A coconut baby massage oil for your care collection.",
+      "details": [
+        "Small oil bottle",
+        "Consumable baby-care item"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -4
+    },
+    {
+      "id": "56",
+      "name": "Hooded Bear Ears Bath Towel",
+      "category": "bath-care",
+      "price": 649,
+      "original": 849,
+      "stages": [
+        "newborn",
+        "0-3-months",
+        "3-6-months",
+        "1-2-years"
+      ],
+      "imageKey": "/images/catalog/item-56.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 753,
+      "available": true,
+      "sizes": [],
+      "description": "A baby bath towel with a playful bear-ear hood.",
+      "details": [
+        "Bear-ear hood",
+        "Wraparound towel design"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -5
+    },
+    {
+      "id": "57",
+      "name": "Tiered Floral Cotton Maternity Maxi Dress",
+      "category": "maternity",
+      "price": 1699,
+      "original": 2299,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-maternity-1.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 766,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A lightweight floral cotton maternity maxi dress designed for comfort through every trimester and beyond.",
+      "details": [
+        "Concealed side nursing zippers",
+        "Empire waist with gentle gathered tiers"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -6
+    },
+    {
+      "id": "58",
+      "name": "Pure Linen Breezy Maternity Kaftan Dress",
+      "category": "maternity",
+      "price": 1899,
+      "original": 2499,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-maternity-2.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 779,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "An ultra-breathable pure linen kaftan dress with a flowy silhouette for bump comfort and nursing.",
+      "details": [
+        "Front placket with natural wooden buttons",
+        "Deep side pockets and relaxed side slits"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -7
+    },
+    {
+      "id": "59",
+      "name": "Block Print Feeding Anarkali Kurti Dress",
+      "category": "maternity",
+      "price": 1599,
+      "original": 2199,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-maternity-3.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 792,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A soft pure cotton maternity and nursing Anarkali dress featuring traditional hand block floral prints.",
+      "details": [
+        "Dual concealed vertical feeding zips",
+        "Flared empire cut with zero waist pressure"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -8
+    },
+    {
+      "id": "60",
+      "name": "Button-Down Nursing Loungewear Dress",
+      "category": "maternity",
+      "price": 1299,
+      "original": 1799,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-maternity-4.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 805,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A breathable striped cotton shirt dress tailored for relaxing hospital stays and everyday home lounging.",
+      "details": [
+        "Full-length front button opening for easy nursing",
+        "Adjustable self-tie fabric belt"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -9
+    },
+    {
+      "id": "61",
+      "name": "Soft Ribbed Knit Maternity Midi Dress",
+      "category": "maternity",
+      "price": 1499,
+      "original": 1999,
+      "stages": [
+        "pregnancy"
+      ],
+      "imageKey": "/images/catalog/item-maternity-5.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.8,
+      "reviews": 818,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A premium modal ribbed stretch midi dress providing flexible, contouring support for your growing baby bump.",
+      "details": [
+        "Super soft stretch ribbed fabric",
+        "Flattering scoop neckline and side walking slit"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -10
+    },
+    {
+      "id": "62",
+      "name": "Pastel Lavender Tiered Flutter-Sleeve Dress",
+      "category": "maternity",
+      "price": 1549,
+      "original": 2099,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-maternity-6.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.7,
+      "reviews": 831,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A breezy lavender tiered cotton frock with flutter sleeves, designed to feel weightless and airy.",
+      "details": [
+        "Concealed horizontal nursing access",
+        "Three-tier gathered skirt that drapes effortlessly"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -11
+    },
+    {
+      "id": "63",
+      "name": "Terracotta Double Gauze Feeding Dress",
+      "category": "maternity",
+      "price": 1749,
+      "original": 2399,
+      "stages": [
+        "pregnancy",
+        "hospital-ready"
+      ],
+      "imageKey": "/images/catalog/item-maternity-7.jpg",
+      "reusable": true,
+      "brand": "KuttyKoodu",
+      "rating": 4.9,
+      "reviews": 844,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A luxurious 100% organic cotton double gauze midi dress in warm terracotta with concealed feeding access.",
+      "details": [
+        "Concealed invisible zip feeding access",
+        "Elasticated puff sleeves and breathable double gauze texture"
+      ],
+      "material": "Cotton is described in this demo listing. Exact fibre composition is not yet provided.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -12
+    },
+    {
+      "id": "64",
+      "name": "Smocked Empire Waist Maternity Sundress",
+      "category": "maternity",
+      "price": 1399,
+      "original": 1899,
+      "stages": [
+        "pregnancy"
+      ],
+      "imageKey": "/images/catalog/item-57.jpg",
+      "reusable": true,
+      "brand": "Little Nest",
+      "rating": 4.6,
+      "reviews": 857,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A romantic dusty pink smocked maternity sundress with a ruffled hem and adjustable tie waist.",
+      "details": [
+        "Stretchy smocked bodice adapts to changing bust",
+        "Flattering bow belt and flutter ruffled hem"
+      ],
+      "material": "Material specifications are not yet provided for this demo product.",
+      "care": "Follow the care label supplied with the product. Verified washing, cleaning and storage instructions will be included in the live listing.",
+      "created": -13
+    }
+  ],
+  "bundles": [
+    [
+      "Hospital Ready Box",
+      "Everything for your first hello.",
+      2499,
+      [
+        "24",
+        "19",
+        "2"
+      ]
+    ],
+    [
+      "First 30 Days Box",
+      "Tiny essentials. Plenty of comfort.",
+      1799,
+      [
+        "1",
+        "5",
+        "19"
+      ]
+    ],
+    [
+      "3–6 Month Box",
+      "For a world of new discoveries.",
+      1499,
+      [
+        "3",
+        "5",
+        "6"
+      ]
+    ],
+    [
+      "Weaning Starter Box",
+      "A happy start to little meals.",
+      999,
+      [
+        "4",
+        "14"
+      ]
+    ],
+    [
+      "First Steps Box",
+      "Ready for a little adventure.",
+      1599,
+      [
+        "13",
+        "8"
+      ]
+    ],
+    [
+      "Learning Box",
+      "Small hands. Big imagination.",
+      1199,
+      [
+        "8",
+        "23"
+      ]
+    ]
+  ]
+}

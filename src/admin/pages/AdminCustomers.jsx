@@ -1,22 +1,25 @@
 import React, { useState } from 'react';
-import { Users, Search, Mail, Phone, MapPin } from 'lucide-react';
+import { useAdmin } from '../AdminContext';
 
 export function AdminCustomers() {
+  const { customers, backendConnected } = useAdmin();
   const [search, setSearch] = useState('');
 
-  const customersList = [
-    { id: 'CUST-101', name: 'Priya Sundaram', email: 'priya.s@example.com', phone: '+91 98401 23456', city: 'Chennai', ordersCount: 5, totalSpent: '₹12,450', joined: 'Oct 2024' },
-    { id: 'CUST-102', name: 'Arjun Mukund', email: 'arjun.m@example.com', phone: '+91 97890 87654', city: 'Coimbatore', ordersCount: 3, totalSpent: '₹6,890', joined: 'Nov 2024' },
-    { id: 'CUST-103', name: 'Sneha Raghavan', email: 'sneha.r@example.com', phone: '+91 99402 11223', city: 'Bangalore', ordersCount: 4, totalSpent: '₹9,320', joined: 'Sep 2024' },
-    { id: 'CUST-104', name: 'Karthik V.', email: 'karthik.v@example.com', phone: '+91 94441 55667', city: 'Madurai', ordersCount: 7, totalSpent: '₹18,200', joined: 'Aug 2024' },
-    { id: 'CUST-105', name: 'Meera Krishnan', email: 'meera.k@example.com', phone: '+91 98840 99887', city: 'Trichy', ordersCount: 2, totalSpent: '₹4,190', joined: 'Nov 2024' },
-    { id: 'CUST-106', name: 'Deepika Raman', email: 'deepika.r@example.com', phone: '+91 98411 77889', city: 'Salem', ordersCount: 6, totalSpent: '₹15,600', joined: 'Jul 2024' },
-  ];
+  const rows = backendConnected
+    ? customers.map(c => ({
+        id: `CUST-${c.id}`,
+        name: c.name,
+        email: c.email,
+        phone: c.phone || '—',
+        ordersCount: c.orders_count,
+        totalSpent: `₹${Number(c.total_spent || 0).toLocaleString('en-IN')}`,
+        joined: c.created_at ? new Date(c.created_at).toLocaleDateString('en-IN') : '—',
+      }))
+    : [];
 
-  const filtered = customersList.filter(c =>
+  const filtered = rows.filter(c =>
     c.name.toLowerCase().includes(search.toLowerCase()) ||
-    c.email.toLowerCase().includes(search.toLowerCase()) ||
-    c.city.toLowerCase().includes(search.toLowerCase())
+    c.email.toLowerCase().includes(search.toLowerCase())
   );
 
   return (
@@ -25,7 +28,7 @@ export function AdminCustomers() {
         <div>
           <h1 style={{ fontSize: '22px', fontWeight: 800, margin: '0 0 4px 0' }}>Customer Directory</h1>
           <p style={{ margin: 0, color: '#64748b', fontSize: '13.5px' }}>
-            Profiles of registered parents, purchase frequency, and lifetime spend.
+            Profiles of registered parents, order frequency, and verified paid spend.
           </p>
         </div>
       </div>
@@ -34,7 +37,7 @@ export function AdminCustomers() {
         <input
           type="text"
           className="admin-form-input"
-          placeholder="Search by name, email, or city..."
+          placeholder="Search by name or email..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           style={{ borderRadius: '24px' }}
@@ -48,35 +51,33 @@ export function AdminCustomers() {
               <tr>
                 <th>Customer</th>
                 <th>Contact</th>
-                <th>Location</th>
                 <th>Orders</th>
-                <th>Total Spent</th>
+                <th>Paid Spend</th>
                 <th>Member Since</th>
               </tr>
             </thead>
             <tbody>
-              {filtered.map((c) => (
-                <tr key={c.id}>
-                  <td>
-                    <div>
+              {filtered.length === 0 ? (
+                <tr><td colSpan={5} style={{ textAlign: 'center', color: '#94a3b8', padding: '24px' }}>No registered customers yet.</td></tr>
+              ) : (
+                filtered.map((c) => (
+                  <tr key={c.id}>
+                    <td>
                       <div style={{ fontWeight: 800, color: '#1e293b' }}>{c.name}</div>
                       <div style={{ fontSize: '11px', color: '#94a3b8' }}>ID: {c.id}</div>
-                    </div>
-                  </td>
-                  <td>
-                    <div style={{ fontSize: '12.5px', color: '#475569' }}>
-                      <div>{c.email}</div>
-                      <div style={{ color: '#94a3b8' }}>{c.phone}</div>
-                    </div>
-                  </td>
-                  <td style={{ fontSize: '13px', color: '#475569' }}>{c.city}</td>
-                  <td>
-                    <span className="admin-stock-badge good">{c.ordersCount} orders</span>
-                  </td>
-                  <td style={{ fontWeight: 800, color: '#0f172a' }}>{c.totalSpent}</td>
-                  <td style={{ fontSize: '12.5px', color: '#64748b' }}>{c.joined}</td>
-                </tr>
-              ))}
+                    </td>
+                    <td>
+                      <div style={{ fontSize: '12.5px', color: '#475569' }}>
+                        <div>{c.email}</div>
+                        <div style={{ color: '#94a3b8' }}>{c.phone}</div>
+                      </div>
+                    </td>
+                    <td><span className="admin-stock-badge good">{c.ordersCount} orders</span></td>
+                    <td style={{ fontWeight: 800, color: '#0f172a' }}>{c.totalSpent}</td>
+                    <td style={{ fontSize: '12.5px', color: '#64748b' }}>{c.joined}</td>
+                  </tr>
+                ))
+              )}
             </tbody>
           </table>
         </div>
@@ -84,4 +85,3 @@ export function AdminCustomers() {
     </div>
   );
 }
-

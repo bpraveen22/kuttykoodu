@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Lock, Mail, ArrowRight, ShieldCheck, ArrowLeft } from 'lucide-react';
+import { Lock, Mail, ArrowRight, ShieldCheck, ArrowLeft, Loader2 } from 'lucide-react';
 import { useAdmin } from './AdminContext';
 
 export function AdminLogin() {
@@ -10,18 +10,20 @@ export function AdminLogin() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
 
-  // If already logged in, redirect to /admin
   React.useEffect(() => {
     if (isAuthenticated) {
       navigate('/admin', { replace: true });
     }
   }, [isAuthenticated, navigate]);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
-    const res = login(email, password);
+    setBusy(true);
+    const res = await login(email, password);
+    setBusy(false);
     if (res.success) {
       navigate('/admin');
     } else {
@@ -29,11 +31,15 @@ export function AdminLogin() {
     }
   };
 
-  const handleQuickLogin = () => {
+  const handleQuickLogin = async () => {
     setEmail('admin@kuttykoodu.com');
     setPassword('admin123');
-    login('admin@kuttykoodu.com', 'admin123');
-    navigate('/admin');
+    setError('');
+    setBusy(true);
+    const res = await login('admin@kuttykoodu.com', 'admin123');
+    setBusy(false);
+    if (res.success) navigate('/admin');
+    else setError(res.error || 'Ensure the FastAPI backend is running on port 8000.');
   };
 
   return (
@@ -48,29 +54,24 @@ export function AdminLogin() {
             onError={(e) => { e.target.src = '/images/kuttykoodu-icon.png'; }}
           />
           <h1>Admin Portal Login</h1>
-          <p>Sign in to manage your KuttyKoodu baby haven dashboard</p>
+          <p>Sign in with your verified JWT admin account</p>
         </div>
 
-        {/* Demo Credentials Box */}
         <div className="admin-credentials-box">
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '6px' }}>
             <ShieldCheck size={16} />
-            <strong>Admin Dashboard Credentials:</strong>
+            <strong>Seeded Development Admin Account:</strong>
           </div>
           <div className="admin-credentials-row">
-            <span>Username / Email:</span>
+            <span>Email:</span>
             <code>admin@kuttykoodu.com</code>
           </div>
           <div className="admin-credentials-row">
             <span>Password:</span>
             <code>admin123</code>
           </div>
-          <button
-            type="button"
-            className="admin-quick-fill-btn"
-            onClick={handleQuickLogin}
-          >
-            ⚡ 1-Click Fill & Instant Sign In
+          <button type="button" className="admin-quick-fill-btn" disabled={busy} onClick={handleQuickLogin}>
+            {busy ? 'Signing in...' : 'Fill & Sign In via FastAPI'}
           </button>
         </div>
 
@@ -125,9 +126,11 @@ export function AdminLogin() {
 
           <button
             type="submit"
+            disabled={busy}
             className="admin-btn-primary"
             style={{ width: '100%', padding: '12px', fontSize: '14px', marginTop: '6px' }}
           >
+            {busy ? <Loader2 size={16} style={{ verticalAlign: 'middle', marginRight: '6px' }} /> : null}
             Log In to Admin Dashboard <ArrowRight size={16} style={{ verticalAlign: 'middle', marginLeft: '6px' }} />
           </button>
 
@@ -152,4 +155,3 @@ export function AdminLogin() {
     </div>
   );
 }
-

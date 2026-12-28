@@ -1,18 +1,15 @@
 import React, { useState, useEffect } from 'react';
-import { Link, useNavigate, useLocation, Navigate } from 'react-router-dom';
+import { Link, useLocation, Navigate } from 'react-router-dom';
 import {
   Home,
   Package,
   LayoutGrid,
   ShoppingCart,
+  CreditCard,
   Users,
   BarChart3,
   Archive,
   Tag,
-  Gift,
-  Star,
-  Image as ImageIcon,
-  UserCheck,
   Settings,
   ExternalLink,
   Search,
@@ -27,6 +24,7 @@ import { AdminDashboard } from './pages/AdminDashboard';
 import { AdminProducts } from './pages/AdminProducts';
 import { AdminCategories } from './pages/AdminCategories';
 import { AdminOrders } from './pages/AdminOrders';
+import { AdminPayments } from './pages/AdminPayments';
 import { AdminCustomers } from './pages/AdminCustomers';
 import { AdminReports } from './pages/AdminReports';
 import { AdminInventory } from './pages/AdminInventory';
@@ -43,6 +41,7 @@ import './admin.css';
 export function AdminLayout() {
   const {
     isAuthenticated,
+    backendConnected,
     currentUser,
     logout,
     searchQuery,
@@ -51,21 +50,12 @@ export function AdminLayout() {
     toastMessage,
   } = useAdmin();
 
-  const navigate = useNavigate();
   const location = useLocation();
-
-  // Active navigation tab
   const [activeTab, setActiveTab] = useState('dashboard');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showNotifications, setShowNotifications] = useState(false);
   const [showProfileMenu, setShowProfileMenu] = useState(false);
 
-  // If not authenticated, immediately redirect to login page (no dashboard render)
-  if (!isAuthenticated) {
-    return <Navigate to="/admin/login" replace />;
-  }
-
-  // Sync sub-path if provided e.g. /admin/products -> products tab
   useEffect(() => {
     const pathParts = location.pathname.split('/').filter(Boolean);
     if (pathParts.length > 1 && pathParts[1] !== 'login') {
@@ -73,15 +63,21 @@ export function AdminLayout() {
     }
   }, [location.pathname]);
 
+  if (!isAuthenticated) {
+    return <Navigate to="/admin/login" replace />;
+  }
+
   const navItems = [
     { id: 'dashboard', label: 'Dashboard', icon: Home },
-    { id: 'products', label: 'Products', icon: Package },
-    { id: 'categories', label: 'Categories', icon: LayoutGrid },
     { id: 'orders', label: 'Orders', icon: ShoppingCart },
-    { id: 'customers', label: 'Customers', icon: Users },
+    { id: 'payments', label: 'Payments & Refunds', icon: CreditCard },
+    { id: 'reports', label: 'Revenue Analytics', icon: BarChart3 },
+    { id: 'products', label: 'Products', icon: Package },
     { id: 'inventory', label: 'Inventory', icon: Archive },
+    { id: 'categories', label: 'Categories', icon: LayoutGrid },
+    { id: 'customers', label: 'Customers', icon: Users },
     { id: 'offers', label: 'Offers & Coupons', icon: Tag },
-    { id: 'settings', label: 'Settings', icon: Settings },
+    { id: 'settings', label: 'Settings & COD', icon: Settings },
   ];
 
   const handleNavClick = (id) => {
@@ -100,6 +96,8 @@ export function AdminLayout() {
         return <AdminCategories />;
       case 'orders':
         return <AdminOrders />;
+      case 'payments':
+        return <AdminPayments />;
       case 'customers':
         return <AdminCustomers />;
       case 'revenue':
@@ -124,12 +122,9 @@ export function AdminLayout() {
     }
   };
 
-  if (!isAuthenticated) return null;
-
   return (
     <div className="admin-root" onClick={() => { setShowNotifications(false); setShowProfileMenu(false); }}>
       <div className="admin-layout-container">
-        {/* Left Sidebar */}
         <aside className={`admin-sidebar ${mobileMenuOpen ? 'open' : ''}`}>
           <Link to="/admin" className="admin-sidebar-logo" onClick={() => handleNavClick('dashboard')} aria-label="KuttyKoodu Admin">
             <img
@@ -155,6 +150,9 @@ export function AdminLayout() {
           </ul>
 
           <div className="admin-sidebar-footer">
+            <div style={{ fontSize: '11px', marginBottom: '8px', color: backendConnected ? '#16a34a' : '#f59e0b', fontWeight: 700, textAlign: 'center' }}>
+              {backendConnected ? '● FastAPI Live Connected' : '● Waiting for FastAPI'}
+            </div>
             <Link to="/" className="admin-view-store-btn" title="View Customer Storefront">
               <ExternalLink size={16} />
               <span>View Store</span>
@@ -162,9 +160,7 @@ export function AdminLayout() {
           </div>
         </aside>
 
-        {/* Main Content Area */}
         <div className="admin-main-wrapper">
-          {/* Topbar */}
           <header className="admin-topbar">
             <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
               <button
@@ -188,7 +184,6 @@ export function AdminLayout() {
             </div>
 
             <div className="admin-topbar-right">
-              {/* Notifications Bell */}
               <div style={{ position: 'relative' }}>
                 <button
                   className="admin-icon-btn"
@@ -209,7 +204,6 @@ export function AdminLayout() {
                 />
               </div>
 
-              {/* Admin Profile */}
               <div style={{ position: 'relative' }}>
                 <div
                   className="admin-profile-chip"
@@ -244,7 +238,6 @@ export function AdminLayout() {
                       width: '200px',
                       padding: '8px',
                       zIndex: 100,
-                      animation: 'slideUp 0.15s ease-out'
                     }}
                     onClick={(e) => e.stopPropagation()}
                   >
@@ -255,39 +248,19 @@ export function AdminLayout() {
                     <button
                       onClick={() => { handleNavClick('settings'); setShowProfileMenu(false); }}
                       style={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '8px',
-                        width: '100%',
-                        padding: '8px 12px',
-                        border: 'none',
-                        background: 'none',
-                        fontSize: '13px',
-                        fontWeight: 600,
-                        color: '#475569',
-                        cursor: 'pointer',
-                        borderRadius: '8px',
-                        textAlign: 'left'
+                        display: 'flex', alignItems: 'center', gap: '8px', width: '100%', padding: '8px 12px',
+                        border: 'none', background: 'none', fontSize: '13px', fontWeight: 600, color: '#475569',
+                        cursor: 'pointer', borderRadius: '8px', textAlign: 'left'
                       }}
                     >
-                      <Settings size={15} /> Store Settings
+                      <Settings size={15} /> Store &amp; COD Settings
                     </button>
                     <button
                       onClick={() => { logout(); setShowProfileMenu(false); }}
                       style={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '8px',
-                        width: '100%',
-                        padding: '8px 12px',
-                        border: 'none',
-                        background: 'none',
-                        fontSize: '13px',
-                        fontWeight: 700,
-                        color: '#e11d48',
-                        cursor: 'pointer',
-                        borderRadius: '8px',
-                        textAlign: 'left'
+                        display: 'flex', alignItems: 'center', gap: '8px', width: '100%', padding: '8px 12px',
+                        border: 'none', background: 'none', fontSize: '13px', fontWeight: 700, color: '#e11d48',
+                        cursor: 'pointer', borderRadius: '8px', textAlign: 'left'
                       }}
                     >
                       <LogOut size={15} /> Sign Out
@@ -298,17 +271,14 @@ export function AdminLayout() {
             </div>
           </header>
 
-          {/* Render Active View / Category */}
           <main style={{ flex: 1 }}>
             {renderActiveView()}
           </main>
         </div>
       </div>
 
-      {/* Global Product Modal */}
       <ProductModal />
 
-      {/* Toast Feedback */}
       {toastMessage && (
         <div className="admin-toast">
           <span>{toastMessage}</span>
@@ -317,4 +287,3 @@ export function AdminLayout() {
     </div>
   );
 }
-

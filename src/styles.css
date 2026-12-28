@@ -4783,4 +4783,1182 @@ form.search input.search-input::placeholder {
   }
 }
 
+/* =====================================================================
+   KuttyKoodu Full-Stack Checkout, Razorpay, COD, Orders & Invoice Styles
+   Brand Palette: Rose Pink #EFA6B8, Baby Blue #9CCFE7, Warm White #FFFCFA, Cream #FFF8F1
+   ===================================================================== */
 
+.kk-checkout-grid {
+  align-items: start;
+}
+
+.kk-checkout-main {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.kk-section-card {
+  margin-bottom: 18px;
+  background: var(--warm-white);
+  border: 1px solid var(--border-pink);
+  border-radius: 18px;
+}
+
+.kk-section-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-size: 1.1rem;
+  color: var(--warm-charcoal);
+}
+
+.kk-card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.kk-card-title-row h3 {
+  margin-bottom: 0;
+}
+
+.kk-saved-addr-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.kk-saved-addr-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border-pink);
+  background: var(--soft-cream);
+  text-align: left;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.kk-saved-addr-chip.active,
+.kk-saved-addr-chip:hover {
+  border-color: var(--primary-pink);
+  background: var(--light-blush-pink);
+}
+
+.kk-saved-addr-chip span {
+  font-size: 0.84rem;
+  color: var(--muted-gray);
+}
+
+.kk-field-err {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #c2415c;
+}
+
+.kk-error-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: #fdecec;
+  border: 1px solid #f4b6be;
+  color: #a42d46;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.kk-pay-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kk-pay-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border-pink);
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.kk-pay-option.selected {
+  border-color: var(--deep-pink);
+  background: var(--light-blush-pink);
+  box-shadow: 0 4px 14px rgba(212, 111, 134, 0.12);
+}
+
+.kk-pay-option.disabled {
+  opacity: 0.72;
+  background: #faf6f3;
+}
+
+.kk-pay-option input[type="radio"] {
+  margin-top: 4px;
+  accent-color: var(--deep-pink);
+}
+
+.kk-pay-option-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.kk-pay-option-icon.online {
+  background: var(--light-powder-blue);
+  color: #2b7598;
+}
+
+.kk-pay-option-icon.cod {
+  background: #fdf1e4;
+  color: #b46a25;
+}
+
+.kk-pay-option-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.kk-pay-option-body small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted-gray);
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.kk-pay-title-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.kk-test-pill,
+.kk-cod-pill {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.kk-test-pill {
+  background: var(--light-powder-blue);
+  color: #226483;
+}
+
+.kk-cod-pill {
+  background: #e4f3e7;
+  color: #2c6d3d;
+}
+
+.kk-summary-card {
+  background: var(--soft-cream);
+  border: 1px solid var(--border-pink);
+  border-radius: 18px;
+}
+
+.kk-coupon-box {
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.kk-coupon-row {
+  display: flex;
+  gap: 8px;
+}
+
+.kk-coupon-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-pink);
+  background: #fff;
+  font-size: 0.88rem;
+}
+
+.kk-coupon-ok {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  color: #2b6f3e;
+  font-weight: 600;
+}
+
+.kk-coupon-clear {
+  margin-left: auto;
+  color: var(--deep-pink);
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-decoration: underline;
+}
+
+.kk-coupon-err {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  color: #b42d49;
+  font-weight: 600;
+}
+
+.kk-coupon-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.kk-coupon-chip {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px dashed var(--primary-pink);
+  color: var(--deep-pink);
+}
+
+.kk-coupon-chip:hover {
+  background: var(--light-blush-pink);
+}
+
+.kk-saving-row {
+  color: #2b6f3e;
+  font-weight: 700;
+}
+
+.kk-strike {
+  text-decoration: line-through;
+  color: var(--muted-gray);
+  font-size: 0.8rem;
+}
+
+.kk-low-stock-tag {
+  color: #c2415c;
+  font-weight: 700;
+}
+
+.kk-place-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.kk-free-ship-note {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  color: var(--warm-charcoal);
+}
+
+.kk-trust-note {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--muted-gray);
+}
+
+.kk-spin {
+  animation: kkSpin 0.9s linear infinite;
+}
+
+@keyframes kkSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Confirmation & Failure Screens */
+.kk-confirm-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  background: var(--warm-white);
+  border: 1px solid var(--border-pink);
+  border-radius: 22px;
+  padding: 36px 28px;
+}
+
+.kk-confirm-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e4f3e7;
+  color: #2b6f3e;
+}
+
+.kk-confirm-icon.failed {
+  background: #fdecec;
+  color: #b42d49;
+}
+
+.kk-confirm-meta {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  background: var(--soft-cream);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 14px;
+  text-align: left;
+}
+
+.kk-confirm-meta > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.kk-confirm-meta span {
+  font-size: 0.76rem;
+  color: var(--muted-gray);
+}
+
+.kk-green-text { color: #2b6f3e; }
+.kk-amber-text { color: #b46a25; }
+.kk-red-text { color: #b42d49; }
+
+.kk-confirm-items {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.kk-confirm-item-row {
+  display: grid;
+  grid-template-columns: 54px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.kk-confirm-item-row:last-child {
+  border-bottom: 0;
+}
+
+.kk-confirm-item-row img,
+.kk-confirm-item-row .photo {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.kk-confirm-item-row small {
+  display: block;
+  color: var(--muted-gray);
+  font-size: 0.8rem;
+}
+
+/* My Orders & Tracking */
+.kk-lookup-form {
+  margin-bottom: 16px;
+}
+
+.kk-lookup-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 10px;
+}
+
+.kk-lookup-row input {
+  padding: 10px 12px;
+  border: 1px solid var(--border-pink);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.kk-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.kk-order-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid var(--border-pink);
+  border-radius: 16px;
+  background: var(--warm-white);
+}
+
+.kk-order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.kk-order-id {
+  display: block;
+  font-size: 1.02rem;
+  color: var(--warm-charcoal);
+}
+
+.kk-order-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.kk-pay-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  background: var(--light-powder-blue);
+  color: #226483;
+}
+
+.kk-pill-status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  background: var(--soft-cream);
+  color: var(--warm-charcoal);
+  border: 1px solid var(--border-pink);
+}
+
+.kk-pill-status.paid,
+.kk-pill-status.delivered,
+.kk-pill-status.confirmed {
+  background: #e4f3e7;
+  color: #2b6f3e;
+  border-color: #c2e3c9;
+}
+
+.kk-pill-status.pending,
+.kk-pill-status.pending-payment,
+.kk-pill-status.processing,
+.kk-pill-status.packed,
+.kk-pill-status.shipped,
+.kk-pill-status.out-for-delivery {
+  background: #fdf4e5;
+  color: #9e621c;
+  border-color: #f0d7ac;
+}
+
+.kk-pill-status.failed,
+.kk-pill-status.cancelled,
+.kk-pill-status.refund-pending {
+  background: #fdecec;
+  color: #a42d46;
+  border-color: #f4b6be;
+}
+
+.kk-track-bar {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--soft-cream);
+}
+
+.kk-track-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  color: var(--muted-gray);
+}
+
+.kk-track-step.done {
+  color: #2b6f3e;
+  font-weight: 700;
+}
+
+.kk-track-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--border-pink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kk-track-step.done .kk-track-dot {
+  background: #e4f3e7;
+  border-color: #9ad0a5;
+  color: #2b6f3e;
+}
+
+.kk-order-status-note {
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: var(--light-blush-pink);
+  color: var(--deep-pink);
+  font-size: 0.85rem;
+}
+
+.kk-order-status-note.pending {
+  background: #fdf4e5;
+  color: #9e621c;
+}
+
+.kk-order-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.kk-order-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.small-btn {
+  padding: 7px 12px !important;
+  font-size: 0.82rem !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.kk-danger-btn {
+  color: #a42d46 !important;
+  border-color: #f4b6be !important;
+}
+
+.kk-order-details {
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kk-history h4 {
+  margin: 4px 0 8px;
+  font-size: 0.9rem;
+}
+
+.kk-history-row {
+  display: grid;
+  grid-template-columns: 140px 1fr auto;
+  gap: 8px;
+  font-size: 0.82rem;
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+.kk-history-row small {
+  color: var(--muted-gray);
+}
+
+.kk-addr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.kk-addr-card p {
+  margin: 6px 0 4px;
+  font-weight: 600;
+}
+
+.kk-addr-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.kk-addr-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.kk-addr-form input,
+.kk-addr-form select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-pink);
+  background: #fff;
+}
+
+/* Invoice Modal */
+.kk-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(53, 51, 40, 0.48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 1000;
+}
+
+.kk-invoice-modal {
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.kk-invoice-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-pink);
+  margin-bottom: 14px;
+}
+
+.kk-invoice-parties {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-size: 0.86rem;
+}
+
+.kk-invoice-parties p {
+  margin: 4px 0 0;
+  color: var(--muted-gray);
+  line-height: 1.45;
+}
+
+.kk-invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  margin-bottom: 14px;
+}
+
+.kk-invoice-table th,
+.kk-invoice-table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+.kk-invoice-totals {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-width: 300px;
+  margin-left: auto;
+  font-size: 0.9rem;
+}
+
+.kk-invoice-totals > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.kk-invoice-totals .total {
+  padding-top: 6px;
+  border-top: 1px solid var(--border-pink);
+  font-size: 1rem;
+}
+
+@media (max-width: 720px) {
+  .kk-lookup-row,
+  .kk-invoice-parties {
+    grid-template-columns: 1fr;
+  }
+  .kk-track-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .kk-history-row {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .kk-confirm-card {
+    padding: 24px 16px;
+  }
+}
+
+@media print {
+  body * { visibility: hidden; }
+  .kk-invoice-modal, .kk-invoice-modal * { visibility: visible; }
+  .kk-invoice-modal {
+    position: fixed;
+    inset: 0;
+    max-width: 100%;
+    max-height: none;
+    box-shadow: none;
+  }
+  .kk-invoice-modal .button-row,
+  .kk-invoice-head .icon-button {
+    display: none !important;
+  }
+}
+
+
+
+
+
+/* ==========================================================================
+   KuttyKoodu Full-Stack Checkout, Payments, Orders & Invoice Styles
+   Preserves Rose Pink (#EFA6B8), Baby Blue (#9CCFE7), Warm White & Cream
+   ========================================================================== */
+.kk-section-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #353328;
+  margin-bottom: 6px;
+}
+.kk-section-head h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+.kk-divider {
+  border: 0;
+  border-top: 1px solid var(--border-pink, #ebdcd5);
+  margin: 18px 0 10px;
+}
+.kk-three-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.kk-saved-addr-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.kk-chip-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-pink, #ebdcd5);
+  background: var(--soft-cream, #FFF8F1);
+  color: #353328;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.kk-chip-btn.active {
+  border-color: #EFA6B8;
+  background: #FCE8ED;
+  color: #b44765;
+}
+.kk-payment-options {
+  display: grid;
+  gap: 12px;
+  margin-top: 6px;
+}
+.kk-payment-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-pink, #ebdcd5);
+  background: #FFFCFA;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.kk-payment-card.selected {
+  border-color: #EFA6B8;
+  background: #FCE8ED;
+}
+.kk-payment-card.disabled {
+  opacity: 0.58;
+  cursor: not-allowed;
+}
+.kk-payment-card input[type="radio"] {
+  margin-top: 4px;
+  accent-color: #d46f86;
+}
+.kk-payment-card strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: #353328;
+}
+.kk-payment-card small {
+  display: block;
+  color: #77727A;
+  margin-top: 2px;
+}
+.kk-mode-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #E5F3FA;
+  color: #256f94;
+}
+.kk-warn-inline {
+  color: #b45309 !important;
+  font-weight: 600;
+}
+.kk-error-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  color: #be123c;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.kk-coupon-box {
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed var(--border-pink, #ebdcd5);
+}
+.kk-coupon-row {
+  display: flex;
+  gap: 8px;
+}
+.kk-coupon-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-pink, #ebdcd5);
+  background: #FFFCFA;
+}
+.kk-coupon-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.kk-coupon-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #FFF8F1;
+  border: 1px dashed #EFA6B8;
+  color: #b44765;
+}
+.kk-coupon-ok {
+  color: #2f7d57;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin: 6px 0 0;
+}
+.kk-coupon-err {
+  color: #be123c;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin: 6px 0 0;
+}
+.kk-preview-item, .kk-confirm-item-row {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f6ede8;
+}
+.kk-preview-item img, .kk-confirm-item-row img {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.kk-preview-item small, .kk-confirm-item-row small {
+  display: block;
+  color: #77727A;
+}
+.kk-success-badge, .kk-failed-badge {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+.kk-success-badge {
+  background: #e8f5ee;
+  color: #2f7d57;
+}
+.kk-failed-badge {
+  background: #fff1f2;
+  color: #be123c;
+}
+.kk-confirm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+  text-align: left;
+  background: #FFF8F1;
+  padding: 14px;
+  border-radius: 14px;
+}
+.kk-confirm-grid span {
+  display: block;
+  font-size: 0.78rem;
+  color: #77727A;
+}
+.kk-status-paid { color: #2f7d57; }
+.kk-status-pending { color: #b45309; }
+.kk-pay-ref code {
+  background: #FCE8ED;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+.kk-spin {
+  animation: kkSpin 0.9s linear infinite;
+}
+@keyframes kkSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* My Orders & Tracking */
+.kk-orders-list {
+  display: grid;
+  gap: 14px;
+}
+.kk-order-card {
+  display: grid;
+  gap: 12px;
+}
+.kk-order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.kk-order-id {
+  font-size: 1.05rem;
+  margin-right: 10px;
+}
+.kk-order-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.kk-pay-badge, .kk-pill-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #FFF8F1;
+  color: #353328;
+}
+.kk-pill-status.paid, .kk-pill-status.delivered, .kk-pill-status.confirmed {
+  background: #e8f5ee;
+  color: #2f7d57;
+}
+.kk-pill-status.pending, .kk-pill-status.pending-payment, .kk-pill-status.processing {
+  background: #fef3c7;
+  color: #92400e;
+}
+.kk-pill-status.cancelled, .kk-pill-status.failed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.kk-track-bar {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  padding: 10px 0 4px;
+}
+.kk-track-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  color: #9ca3af;
+}
+.kk-track-step.done {
+  color: #2f7d57;
+  font-weight: 700;
+}
+.kk-track-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kk-track-step.done .kk-track-dot {
+  background: #e8f5ee;
+  color: #2f7d57;
+}
+.kk-order-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-top: 1px solid #f6ede8;
+  padding-top: 10px;
+}
+.kk-order-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.kk-danger-btn {
+  color: #be123c !important;
+  border-color: #fecdd3 !important;
+}
+.kk-history {
+  background: #FFF8F1;
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 10px;
+}
+.kk-history h4 {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+}
+.kk-history-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  padding: 4px 0;
+  border-bottom: 1px solid #f1e4dc;
+}
+.kk-lookup-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 10px;
+}
+.kk-lookup-row input {
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-pink, #ebdcd5);
+}
+.kk-addr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+.kk-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(53, 51, 40, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 1000;
+}
+.kk-invoice-modal {
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #FFFCFA;
+}
+.kk-invoice-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+.kk-invoice-parties {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-size: 0.88rem;
+}
+.kk-invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+}
+.kk-invoice-table th, .kk-invoice-table td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #f1e4dc;
+}
+.kk-invoice-totals > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+}
+.kk-invoice-totals .total {
+  border-top: 1px solid #ebdcd5;
+  margin-top: 6px;
+  padding-top: 8px;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 720px) {
+  .kk-three-fields, .kk-lookup-row, .kk-invoice-parties, .kk-confirm-grid {
+    grid-template-columns: 1fr;
+  }
+  .kk-track-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
